@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Winstock Enterprise | Global Tender Portal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .hero-gradient { background: linear-gradient(135deg, #1e3a8a 0%, #064e3b 100%); }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+
+    <nav class="bg-white shadow-md p-4 sticky top-0 z-50">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-blue-900">WINSTOCK <span class="text-green-700">ENTERPRISE</span></h1>
+            <div class="space-x-6 hidden md:block">
+                <a href="#" class="hover:text-blue-600">Home</a>
+                <a href="#" class="hover:text-blue-600">Browse Tenders</a>
+                <a href="#" class="hover:text-blue-600">Post a Tender</a>
+                <button class="bg-blue-900 text-white px-4 py-2 rounded-lg">Login / Sign Up</button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-gradient text-white py-20 px-4 text-center">
+        <h2 class="text-4xl md:text-6xl font-extrabold mb-4">Find Your Next Big Opportunity</h2>
+        <p class="text-xl mb-8 opacity-90">The #1 Platform for Construction, IT, and Supply Tenders.</p>
+        <div class="max-w-2xl mx-auto flex bg-white rounded-full overflow-hidden shadow-xl">
+            <input type="text" placeholder="Search tenders (e.g. 'Solar', 'Roadwork')..." class="w-full px-6 py-4 text-gray-800 outline-none">
+            <button class="bg-green-600 px-8 py-4 font-bold hover:bg-green-700 transition">SEARCH</button>
+        </div>
+    </header>
+
+    <section class="container mx-auto py-12 px-4">
+        <h3 class="text-3xl font-bold mb-8 text-gray-800 border-l-4 border-green-600 pl-4">Latest Opportunities</h3>
+        
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-200 hover:shadow-lg transition">
+                <span class="text-xs font-bold text-blue-600 uppercase tracking-widest">Construction</span>
+                <h4 class="text-xl font-bold mt-2">Nairobi Smart City - Phase 2 Road Expansion</h4>
+                <p class="text-gray-600 mt-2 text-sm">Design and construction of 12km drainage and tarmac roads...</p>
+                <div class="mt-4 flex justify-between items-center text-sm border-t pt-4">
+                    <span class="text-red-500 font-semibold">Ends: April 15, 2026</span>
+                    <button class="text-blue-800 font-bold hover:underline">View Details →</button>
+                </div>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-200 hover:shadow-lg transition">
+                <span class="text-xs font-bold text-green-600 uppercase tracking-widest">IT Services</span>
+                <h4 class="text-xl font-bold mt-2">Cloud Infrastructure Migration Project</h4>
+                <p class="text-gray-600 mt-2 text-sm">Migration of internal databases to a hybrid cloud environment...</p>
+                <div class="mt-4 flex justify-between items-center text-sm border-t pt-4">
+                    <span class="text-red-500 font-semibold">Ends: April 22, 2026</span>
+                    <button class="text-blue-800 font-bold hover:underline">View Details →</button>
+                </div>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-200 hover:shadow-lg transition">
+                <span class="text-xs font-bold text-purple-600 uppercase tracking-widest">Supply</span>
+                <h4 class="text-xl font-bold mt-2">Annual Medical Stationery Supply</h4>
+                <p class="text-gray-600 mt-2 text-sm">Framework agreement for the supply of customized hospital forms...</p>
+                <div class="mt-4 flex justify-between items-center text-sm border-t pt-4">
+                    <span class="text-red-500 font-semibold">Ends: May 01, 2026</span>
+                    <button class="text-blue-800 font-bold hover:underline">View Details →</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-gray-900 text-white py-12 text-center">
+        <h3 class="text-2xl font-bold mb-4">Post your tender and reach 5,000+ verified suppliers</h3>
+        <button class="bg-white text-gray-900 px-8 py-3 rounded-lg font-bold hover:bg-gray-200 transition">Get Started Today</button>
+    </section>
+
+</body>
+</html>
